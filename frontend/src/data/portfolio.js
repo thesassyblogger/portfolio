@@ -51,7 +51,7 @@ export const EXPERIENCE = [
   {
     role: "Full Stack Engineer",
     company: "Pqxel Inc.",
-    period: "May 2025 — Jun 2026",
+    period: "May 2025 — Nov 2026",
     location: "Regina, SK · Remote",
     points: [
       "Engineered end-to-end web platforms using React, Node.js, Express, and MongoDB.",

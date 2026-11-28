@@ -53,8 +53,8 @@ export default function Navbar({ active }) {
         </div>
 
         <div className="hidden md:flex items-center gap-2 lg:gap-3">
-          <a href={resumeUrl} download data-testid="nav-resume-cta" className="inline-flex items-center font-mono-accent text-xs tracking-[0.15em] uppercase bg-[#BF5537] text-[#F7F4ED] px-3 lg:px-4 py-2 hover:bg-[#1B1A16] transition-colors">
-            R&eacute;sum&eacute;
+          <a href={resumeUrl} target="_blank" rel="noopener noreferrer" data-testid="nav-resume-cta" className="inline-flex items-center font-mono-accent text-xs tracking-[0.15em] uppercase bg-[#BF5537] text-[#F7F4ED] px-3 lg:px-4 py-2 hover:bg-[#1B1A16] transition-colors">
+            Resume
           </a>
           <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" data-testid="nav-linkedin-cta" className={actionClass}>
             LinkedIn
@@ -77,8 +77,8 @@ export default function Navbar({ active }) {
                 {item}
               </button>
             ))}
-            <a href={resumeUrl} download data-testid="nav-mobile-resume-cta" className="font-mono-accent text-left text-sm tracking-[0.15em] uppercase text-[#BF5537]">
-              Download R&eacute;sum&eacute; &darr;
+            <a href={resumeUrl} target="_blank" rel="noopener noreferrer" data-testid="nav-mobile-resume-cta" className="font-mono-accent text-left text-sm tracking-[0.15em] uppercase text-[#BF5537]">
+              View Resume &nearr;
             </a>
             <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" data-testid="nav-mobile-linkedin-cta" className="font-mono-accent text-left text-sm tracking-[0.15em] uppercase text-[#1B1A16] hover:text-[#BF5537]">
               LinkedIn
